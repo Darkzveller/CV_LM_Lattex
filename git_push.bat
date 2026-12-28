@@ -1,2 +1,2 @@
 echo off
-git status && git add . && git commit -m "Finito" && git push
+git status && git add . && git commit -m "ajout cv bro" && git push

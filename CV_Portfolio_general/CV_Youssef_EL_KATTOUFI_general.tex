@@ -1,0 +1,119 @@
+% ============================================================================
+% CV Youssef EL KATTOUFI - version generale (portfolio)
+% Meme mise en page que Bell/..._Bell_2027_v9.tex. Compiler avec LuaLaTeX.
+% ============================================================================
+\documentclass[11pt,a4paper]{extarticle}
+\usepackage[a4paper,top=0.7cm,bottom=0.5cm,left=1.24cm,right=1.24cm]{geometry}
+\usepackage{fontspec}
+\setmainfont{Carlito}[BoldFont={Carlito Bold}, ItalicFont={Carlito Italic},Ligatures=NoCommon]
+\usepackage[french]{babel}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={CV - Youssef EL KATTOUFI - Electronique et Informatique},pdfauthor={Youssef EL KATTOUFI},pdfsubject={CV general - stage de quatre mois a partir d'avril 2027},colorlinks=true,urlcolor=bleu}
+\definecolor{bleu}{HTML}{263068}
+\definecolor{rouge}{HTML}{E6332A}
+\definecolor{gris}{HTML}{9EA6B6}
+\definecolor{anthracite}{HTML}{222936}
+\definecolor{secondaire}{HTML}{475269}
+\definecolor{fond}{HTML}{F0F2F7}
+\color{anthracite}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\emergencystretch}{1em}
+\renewcommand{\arraystretch}{0.98}
+\newcommand{\stage}{RECHERCHE UN STAGE DE 4 MOIS À PARTIR D'AVRIL 2027}
+
+% --- Composants typographiques ------------------------------------------------
+\titleformat{\section}{\fontsize{11.0}{12.6}\bfseries\color{bleu}}{}{0pt}{\MakeUppercase}[{\vspace{-2pt}\color{rouge}\titlerule[.66pt]}]
+\titlespacing*{\section}{0pt}{3.6pt}{2.2pt}
+\setlist[itemize]{leftmargin=11pt,topsep=.8pt,itemsep=.65pt,parsep=0pt,partopsep=0pt,label={\color{rouge}\raisebox{.4ex}{\tiny$\bullet$}}}
+\newcommand{\entry}[4]{%
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X>{\raggedleft\arraybackslash}p{3.08cm}@{}}
+ {\bfseries\color{bleu}#1} & {\fontsize{9.7}{11.0}\selectfont\color{secondaire}#2} \\[-2pt]
+ {\fontsize{9.7}{11.1}\selectfont\color{secondaire}#3} & {\fontsize{9.7}{11.0}\selectfont\color{secondaire}#4}
+\end{tabularx}\vspace{-2.6pt}\par}
+\newcommand{\gapentry}{\vspace{2.4pt}}
+\newcommand{\comp}[2]{\textbf{\color{bleu}#1} \hspace{2pt} #2\par}
+
+
+\begin{document}
+% Profil et coordonnees ; couleurs et structure d'origine conservees
+\begin{minipage}[t]{.635\linewidth}
+  {\fontsize{22.9}{23.9}\selectfont\bfseries\color{bleu}Youssef EL KATTOUFI}\par\vspace{1.5pt}
+  {\fontsize{11.2}{12.5}\selectfont\bfseries\color{rouge}ÉLÈVE-INGÉNIEUR -- ÉLECTRONIQUE ET INFORMATIQUE}\par\vspace{1.1pt}
+  {\fontsize{10.3}{11.4}\selectfont\bfseries\color{bleu}\stage}\par
+\end{minipage}\hfill
+\begin{minipage}[t]{.355\linewidth}\raggedleft
+  {\fontsize{9.8}{11.2}\selectfont
+  Choisy-le-Roi, France\\
+  \href{tel:+33651654237}{+33 6 51 65 42 37}\\
+  \href{mailto:elkattoufi.youssef@hotmail.com}{elkattoufi.youssef@hotmail.com}\\
+  \href{https://www.linkedin.com/in/youssef-el-kattoufi-5a04a0282/}{LinkedIn} \quad\textcolor{gris}{|}\quad \href{https://github.com/Darkzveller}{GitHub}\\
+  \href{https://darkzveller.github.io/Portfolio/}{\textbf{Portfolio : darkzveller.github.io/Portfolio}} }
+\end{minipage}
+\vspace{4.1pt}
+\textcolor{rouge}{\rule{1.35cm}{1.75pt}}\hspace{1pt}\textcolor{gris!65}{\rule{\dimexpr\linewidth-1.45cm\relax}{.6pt}}\par\vspace{3.0pt}
+{\fontsize{10.4}{12.2}\selectfont
+Élève-ingénieur en \textbf{électronique et informatique} à Polytech Sorbonne, je conçois des cartes et le code qui tourne dessus : \textbf{systèmes embarqués}, \textbf{FPGA}, \textbf{robotique} et \textbf{objets connectés}. Je cherche un stage pour mettre ces compétences au service de \textbf{projets concrets}.\par}
+
+\section{Expériences professionnelles}
+\entry{Apprenti ingénieur -- Génie électrique}{Oct. 2024 -- août 2025}{Syctom -- sites Isséane et Saint-Ouen}{Île-de-France}
+\begin{itemize}
+  \item Renouvellement de la \textbf{GTB} d'un bâtiment : étude de 28 tableaux électriques, synoptique réseau sous \textbf{AutoCAD}, rédaction des pièces du marché public (CCPAE, DPGF).
+  \item Suivi de liaisons de sûreté en \textbf{fibre optique} et étude technico-économique de \textbf{bornes de recharge}.
+\end{itemize}
+\gapentry
+\entry{Stagiaire technicien électronicien supérieur}{Avr. -- juin 2024}{Thales (ex-Cobham) Aerospace Communications}{Rungis}
+\begin{itemize}
+  \item Banc de test d'une carte électronique, réalisé seul : séquences de test et interface de commande en \textbf{C++}, simulations \textbf{LTspice}, diagnostic. Banc \textbf{fonctionnel}.
+\end{itemize}
+
+\gapentry
+\entry{Surveillant sauveteur aquatique}{2024 -- 2026}{Grand Paris Sud Est Avenir -- piscine de Villecresnes (saisons, vacations)}{Villecresnes}
+\begin{itemize}
+  \item Surveillance des bassins en équipe (jusqu'à 1\,000 personnes), prévention et premiers secours. \textbf{BNSSA, PSE2.}
+\end{itemize}
+
+\section{Projets techniques \& associatifs}
+\entry{Coupe de France de robotique -- Responsable électronique / asservissement}{2023 -- 2025}{Club CRAC -- robot autonome développé à cinq}{Associatif}
+\begin{itemize}
+  \item Prototype de base roulante, socles logiciels et \textbf{machines à états} des cartes actionneurs, code complet des \textbf{PAMI}, odométrie et asservissements \textbf{PID}, documentation pour les futurs membres.
+  \item \textbf{Résultat :} 2\textsuperscript{e} en Île-de-France et 47\textsuperscript{e} en France. \textbf{Outils :} C++, ESP32/STM32, CAN, Git, PlatformIO.
+\end{itemize}
+\gapentry
+\entry{Radar à ultrasons sur FPGA}{2026}{Polytech Sorbonne -- DE10-Lite, projet mené seul}{Universitaire}
+\begin{itemize}
+  \item Balayage 2D par capteur HC-SR04 sur servomoteur, en \textbf{Verilog} avec \textbf{Nios II}, support imprimé en 3D. \textbf{Résultat :} fonctionnel, précision au degré près.
+\end{itemize}
+\gapentry
+\entry{Trottinette électrique \og Dual Motors \fg{} sans terres rares}{2024 -- 2025}{IUT de Cachan -- en binôme}{Universitaire}
+\begin{itemize}
+  \item Rebobinage moteur, \textbf{PCB} de pilotage, support mécanique en CAO, essais sur \textbf{onduleur triphasé}. PCB et mécanique terminés.
+\end{itemize}
+\gapentry
+\entry{Traitement du signal -- Réception et décodage DCF77}{2025 -- 2026}{Polytech Sorbonne -- radio à 77,5 kHz}{Universitaire}
+\begin{itemize}
+  \item Décodage d'un signal bruité sous \textbf{MATLAB} : filtre RII d'ordre 8, détection d'enveloppe, seuil adaptatif.
+\end{itemize}
+
+\section{Formation}
+\entry{Diplôme d'ingénieur -- Électronique et Informatique}{2025 -- 2028}{Polytech Sorbonne -- Sorbonne Université. Semestre 9 prévu à l'Université de Moncton (Canada)}{Paris}
+\vspace{1pt}
+\entry{BUT Génie électrique et informatique industrielle -- option Électricité et maîtrise de l'énergie}{2022 -- 2025}{IUT de Cachan -- Université Paris-Saclay}{Cachan}
+
+\section{Compétences}
+{\fontsize{10.2}{12.2}\selectfont
+\comp{Embarqué :}{C, C++, STM32, ESP32, FreeRTOS, VHDL / Verilog, CAN, UART, SPI, I\textsuperscript{2}C, PID}
+\comp{Logiciel \& réseaux :}{Python, MQTT, HTTP REST, Node-RED, Git, PlatformIO}
+\comp{Conception \& atelier :}{KiCad, LTspice, MATLAB, SolidWorks, AutoCAD Electrical, oscilloscope, impression 3D}
+\comp{Langues :}{français, anglais B1}
+\comp{Intérêts :}{vélo, webcomics, jeux vidéo, bricolage et bidouillage}
+\par}
+
+\end{document}
